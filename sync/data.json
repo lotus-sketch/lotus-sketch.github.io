@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "app": "kotoba-no-heya",
+  "updatedAt": "2026-12-04T20:30:08.160Z",
+  "data": {
+    "notebook": {
+      "folders": [
+        {
+          "id": "folder-default",
+          "name": "我的笔记",
+          "createdAt": 1796411635496
+        }
+      ],
+      "notes": [],
+      "activeFolderId": "folder-default",
+      "activeNoteId": ""
+    },
+    "videoNotes": {
+      "video-sample-2": "qqqq",
+      "video-sample-1": "1111"
+    },
+    "grammar": {
+      "items": [
+        {
+          "id": "g-01",
+          "section": "judge",
+          "pattern": "～は～です",
+          "connection": "名词 + は + 名词 + です",
+          "explanation": "说明“A 是 B”，是最基本的判断句。",
+          "exampleJa": "私は学生です。",
+          "exampleZh": "我是学生。",
+          "level": "N5",
+          "textbook": "标日初上 L1",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-02",
+          "section": "negation",
+          "pattern": "～は～ではありません",
+          "connection": "名词 + は + 名词 + ではありません",
+          "explanation": "礼貌地否定“A 是 B”。口语中也说「じゃありません」。",
+          "exampleJa": "田中さんは先生ではありません。",
+          "exampleZh": "田中先生不是老师。",
+          "level": "N5",
+          "textbook": "标日初上 L1",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-03",
+          "section": "negation",
+          "pattern": "～は～ですか",
+          "connection": "名词 + は + 名词 + ですか",
+          "explanation": "句尾加「か」构成礼貌疑问句，语序不变。",
+          "exampleJa": "あなたは留学生ですか。",
+          "exampleZh": "你是留学生吗？",
+          "level": "N5",
+          "textbook": "标日初上 L1",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-04",
+          "section": "demonstrative",
+          "pattern": "これ・それ・あれ",
+          "connection": "これ／それ／あれ + は + 名词 + です",
+          "explanation": "分别指离说话人近、离听话人近、离双方都远的事物。",
+          "exampleJa": "これは私のノートです。",
+          "exampleZh": "这是我的笔记本。",
+          "level": "N5",
+          "textbook": "标日初上 L2",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-05",
+          "section": "demonstrative",
+          "pattern": "この・その・あの＋名词",
+          "connection": "この／その／あの + 名词",
+          "explanation": "后面必须接名词，不能单独使用。",
+          "exampleJa": "あの人は誰ですか。",
+          "exampleZh": "那个人是谁？",
+          "level": "N5",
+          "textbook": "标日初上 L2",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-06",
+          "section": "case",
+          "pattern": "～に～があります／います",
+          "connection": "场所 + に + 物／人 + が + あります／います",
+          "explanation": "表示某处有某物（あります）或某人、动物（います）。",
+          "exampleJa": "机の上に本があります。",
+          "exampleZh": "桌子上有一本书。",
+          "level": "N5",
+          "textbook": "标日初上 L4",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-07",
+          "section": "case",
+          "pattern": "は 和 が",
+          "connection": "主题 + は／主语 + が",
+          "explanation": "「は」提示已知主题，「が」提示新信息或焦点。",
+          "exampleJa": "誰が来ましたか。— 田中さんが来ました。",
+          "exampleZh": "谁来了？——田中来了。",
+          "level": "N4",
+          "textbook": "标日初上 L9",
+          "status": "需复习",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-08",
+          "section": "case",
+          "pattern": "を",
+          "connection": "名词 + を + 他动词",
+          "explanation": "标记动作的直接对象。",
+          "exampleJa": "毎朝、パンを食べます。",
+          "exampleZh": "每天早上吃面包。",
+          "level": "N5",
+          "textbook": "标日初上 L5",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-09",
+          "section": "case",
+          "pattern": "に",
+          "connection": "名词 + に + 动词",
+          "explanation": "表示时间点、目的地、动作对象或存在场所。",
+          "exampleJa": "七時に起きます。",
+          "exampleZh": "七点起床。",
+          "level": "N5",
+          "textbook": "标日初上 L5",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-10",
+          "section": "case",
+          "pattern": "で",
+          "connection": "名词 + で + 动词",
+          "explanation": "表示动作发生的场所、手段或材料。",
+          "exampleJa": "図書館で勉強します。",
+          "exampleZh": "在图书馆学习。",
+          "level": "N5",
+          "textbook": "标日初上 L6",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-11",
+          "section": "adverbial",
+          "pattern": "も",
+          "connection": "名词 + も",
+          "explanation": "表示“也”，代替「は」和「が」。",
+          "exampleJa": "私も日本語を勉強します。",
+          "exampleZh": "我也学日语。",
+          "level": "N5",
+          "textbook": "标日初上 L3",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-12",
+          "section": "adverbial",
+          "pattern": "だけ／しか～ない",
+          "connection": "名词 + だけ／名词 + しか + 否定",
+          "explanation": "「だけ」表示“只、仅”；「しか」必须与否定呼应。",
+          "exampleJa": "水しか飲みません。",
+          "exampleZh": "只喝水。",
+          "level": "N4",
+          "textbook": "标日初上 L20",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-13",
+          "section": "verb",
+          "pattern": "ます形",
+          "connection": "动词词干 + ます",
+          "explanation": "礼貌体，用于一般叙述和正式场合。",
+          "exampleJa": "毎日、日本語を勉強します。",
+          "exampleZh": "每天学习日语。",
+          "level": "N5",
+          "textbook": "标日初上 L5",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-14",
+          "section": "verb",
+          "pattern": "て形",
+          "connection": "动词て形 + ～",
+          "explanation": "连接动作、表示方法，或构成进行、状态表达。",
+          "exampleJa": "朝ごはんを食べて、学校へ行きます。",
+          "exampleZh": "吃完早饭去学校。",
+          "level": "N4",
+          "textbook": "标日初上 L14",
+          "status": "需复习",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-15",
+          "section": "tense",
+          "pattern": "た形",
+          "connection": "动词た形",
+          "explanation": "表示过去或完成，礼貌体为「ました」。",
+          "exampleJa": "昨日、映画を見ました。",
+          "exampleZh": "昨天看了电影。",
+          "level": "N4",
+          "textbook": "标日初上 L13",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-16",
+          "section": "verb",
+          "pattern": "ない形",
+          "connection": "动词ない形",
+          "explanation": "表示否定，礼貌体为「ません」。",
+          "exampleJa": "今日は学校へ行きません。",
+          "exampleZh": "今天不去学校。",
+          "level": "N4",
+          "textbook": "标日初上 L17",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-17",
+          "section": "adjective",
+          "pattern": "形容词的现在与过去",
+          "connection": "い形容词／な形容词 + です",
+          "explanation": "い形容词直接接「です」；な形容词加「です」，过去用「でした」。",
+          "exampleJa": "この部屋は静かでした。",
+          "exampleZh": "这个房间很安静。",
+          "level": "N5",
+          "textbook": "标日初上 L8",
+          "status": "已学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-18",
+          "section": "request",
+          "pattern": "～たい",
+          "connection": "动词ます形去ます + たい",
+          "explanation": "表示第一人称的愿望。",
+          "exampleJa": "日本へ行きたいです。",
+          "exampleZh": "想去日本。",
+          "level": "N5",
+          "textbook": "标日初上 L18",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-19",
+          "section": "tense",
+          "pattern": "～ている",
+          "connection": "动词て形 + いる",
+          "explanation": "表示正在进行的动作，或动作结果留下的状态。",
+          "exampleJa": "今、音楽を聞いています。",
+          "exampleZh": "现在正在听音乐。",
+          "level": "N4",
+          "textbook": "标日初上 L15",
+          "status": "需复习",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-20",
+          "section": "connection",
+          "pattern": "～ながら",
+          "connection": "动词ます形去ます + ながら",
+          "explanation": "表示两个动作同时进行，主语相同。",
+          "exampleJa": "音楽を聞きながら、勉強します。",
+          "exampleZh": "一边听音乐一边学习。",
+          "level": "N4",
+          "textbook": "标日初上 L24",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-21",
+          "section": "connection",
+          "pattern": "～ので",
+          "connection": "普通形 + ので",
+          "explanation": "表示客观原因，语气比「から」委婉。",
+          "exampleJa": "雨が降っているので、家にいます。",
+          "exampleZh": "因为在下雨，所以待在家里。",
+          "level": "N3",
+          "textbook": "标日初上 L32",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-22",
+          "section": "keigo",
+          "pattern": "お～ください",
+          "connection": "お + 动词ます形去ます + ください",
+          "explanation": "敬语请求，用于请对方做某事。",
+          "exampleJa": "こちらにお掛けください。",
+          "exampleZh": "请坐这边。",
+          "level": "N4",
+          "textbook": "标日初上 L28",
+          "status": "未学",
+          "createdAt": 1796391303069
+        },
+        {
+          "id": "g-23",
+          "section": "keigo",
+          "pattern": "お～いただく",
+          "connection": "お + 动词ます形去ます + いただく",
+          "explanation": "谦让语，表示请对方为自己做某事。",
+          "exampleJa": "先生に作文を見ていただきました。",
+          "exampleZh": "请老师帮我看了作文。",
+          "level": "N3",
+          "textbook": "标日初上 L40",
+          "status": "未学",
+          "createdAt": 1796391303069
+        }
+      ],
+      "version": "2026.12-01"
+    },
+    "bookmarks": [
+      {
+        "id": "bookmark-mx9dzi30-nvueu",
+        "title": "日语复合动词学习",
+        "url": "https://rainyaya.github.io/bikuri-goizukan/#sponsor"
+      },
+      {
+        "id": "bookmark-mx9dyp0i-2j6kb",
+        "title": "日语歌",
+        "url": "https://singren.cn/#/sing?songId=8"
+      }
+    ]
+  }
+}
