@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "kotoba-no-heya",
-  "updatedAt": "2026-12-04T20:30:08.160Z",
+  "updatedAt": "2026-12-05T08:21:50.248Z",
   "data": {
     "notebook": {
       "folders": [
@@ -15,10 +15,7 @@
       "activeFolderId": "folder-default",
       "activeNoteId": ""
     },
-    "videoNotes": {
-      "video-sample-2": "qqqq",
-      "video-sample-1": "1111"
-    },
+    "videoNotes": {},
     "grammar": {
       "items": [
         {
